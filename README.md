@@ -1,26 +1,143 @@
-<h1 align="center">Hi 👋, I'm Tojimatov Umidjon</h1>
-<h3 align="center">A passionate frontend developer from Uzbekistan 🇺🇿</h3>
 
-- 🔭 I’m currently working on [Movie](https://github.com/umid-web/Movie)
+<div align="center">
 
-- 🌱 I’m currently learning **Frontend Development, React**
+# 👋 Hi, I'm Umidjon Tojimatov
 
-- 👯 I’m looking to collaborate on [Movie](https://github.com/umid-web/Movie)
+### Frontend Developer | React.js Developer 🇺🇿
 
-- 🤝 I’m looking for help with **React.js, Vue.js, Python**
+Building modern, responsive, and user-friendly web applications.
 
-- 💬 Ask me about **Frontend Development, React**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umid-web)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umidjon-tojimatov-1b753935a/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/umidjon.0525)
 
-- 📫 How to reach me **umidjontojimatov742@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
+---
+
+## 🚀 About Me
+
+- 👨‍💻 I'm a Frontend Developer passionate about building modern web applications.
+- 🎓 Fourth-year student at Fergana State University.
+- 🌱 Currently improving my skills in React.js and modern frontend technologies.
+- 💻 Interested in creating real-world projects and solving practical problems.
+- 🤝 Open to collaboration, learning opportunities, and new challenges.
+- 🎯 My goal is to become a professional Software Developer.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Frontend Development
+
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/umidjon-tojimatov-1b753935a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/umidjon-tojimatov-1b753935a/" height="30" width="40" /></a>
-<a href="https://instagram.com/instagram.com/umidjon.0525" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram.com/umidjon.0525" height="30" width="40" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript"/>
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/>
+  </a>
+  <a href="https://sass-lang.com/">
+    <img src="https://skillicons.dev/icons?i=sass" width="45" alt="Sass"/>
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind CSS"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Programming & Tools
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/https://www.buymeacoffee.com/umidjon"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/umidjon" /></a></p><br><br>
+<p align="left">
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code"/>
+  </a>
+  <a href="https://www.figma.com/">
+    <img src="https://skillicons.dev/icons?i=figma" width="45" alt="Figma"/>
+  </a>
+  <a href="https://vite.dev/">
+    <img src="https://skillicons.dev/icons?i=vite" width="45" alt="Vite"/>
+  </a>
+</p>
+
+---
+
+## 💼 Featured Projects
+
+### 🎬 Movie
+A movie-related web development project.
+
+- Repository: [Movie](https://github.com/umid-web/Movie)
+- Live Demo: [View Project](https://youtube-clone1-flame.vercel.app/)
+
+### 🌐 Portfolio
+My personal developer portfolio.
+
+- Repository: [Portfolio](https://github.com/umid-web/Portfolio)
+- Live Demo: [View Portfolio](https://portfolio-umber-chi-39.vercel.app/)
+
+### 🎓 EduControl Pro
+An education center management system focused on automating administrative and educational processes.
+
+- Technologies: React.js, Vite, JavaScript, SCSS.
+- Project: Currently in development.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=umid-web&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umid-web&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=umid-web&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="mailto:umidjontojimatov742@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/umidjon-tojimatov-1b753935a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/umidjon.0525">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+📧 **Email:** umidjontojimatov742@gmail.com
+
+---
+
+<div align="center">
+
+### 💡 "Great things are built one line of code at a time."
+
+**Thanks for visiting my profile! ⭐**
+
+<img src="https://komarev.com/ghpvc/?username=umid-web&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+
+</div>
